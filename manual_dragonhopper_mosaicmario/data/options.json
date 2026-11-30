@@ -5,7 +5,7 @@
             "display_name": "Lexer Fight Unlock",
             "type": "Choice",
             "description": [
-                "Criteria under which Stage 6-6 becomes accessible to fight Lexer.",
+                "Criteria under which Lexer becomes vulnerable in Stage 6-6.",
                 "Star Medals: Collect the required number of Star Medals",
                 "Bosses: Defeat the required number of bosses",
                 "Spirits: Release the required number of spirits"
